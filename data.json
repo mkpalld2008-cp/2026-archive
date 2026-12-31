@@ -1,0 +1,142 @@
+{
+  "categories": [
+    { "id": "build", "label": "Projects" },
+    { "id": "competition", "label": "Competitions" },
+    { "id": "open-source", "label": "Open Source" },
+    { "id": "sports", "label": "Sport & Leadership" }
+  ],
+  "reflections": {
+    "lessons": "An idea is only the beginning. Building a project means working through technical problems and making the idea usable. Team projects also call for communication and shared responsibility.\n\nMy Eventyay pull request closed without merging. An open-source contribution can still be a learning experience when it is not accepted. The cricket field and the Sports Club also reminded me that growth happens beyond coding.",
+    "letter": "Dear 2027,\n\n2026 was the year I stopped just thinking about building things and started actually building them.\n\nFrom creating my first digital projects to contributing to open source, participating in hackathons, and taking responsibility beyond the classroom, this year taught me that progress isn't always measured by wins, certificates or merged pull requests.\n\nSome things worked. Some didn't. But every experience taught me something.\n\nIn 2027, I want to build things that solve real problems, become a better developer, take on bigger challenges, and never lose the curiosity that made me start.\n\nI don't know exactly what 2027 holds. But I know I want to enter it with more experience, more courage, and a willingness to keep learning.\n\n2026 wasn't the destination. It was the beginning."
+  },
+  "entries": [
+    {
+      "id": "monthend",
+      "title": "MonthEND",
+      "category": "competition",
+      "date": "2026-10-30",
+      "dateLabel": "October 30, 2026",
+      "summary": "Best Use of Gemma 4 · Hacktoberfest Hack Day Panipat × NIAT–GeetaU.",
+      "story": "MonthEND was a team project focused on financial pacing and budgeting for students, hostel residents and young working people. Its concepts explored planning spending across a financial cycle, preparing for purchases and understanding the money available for monthly expenses.",
+      "evidence": [
+        { "label": "Team Repository", "url": "https://github.com/nihal-hnm/MonthEND" }
+      ],
+      "media": [
+        { "src": "assets/certificates/monthend-certificate.jpg", "alt": "Best Use of Gemma 4 award certificate", "caption": "Best Use of Gemma 4 — Hacktoberfest Hack Day Panipat × NIAT–GeetaU, October 30, 2026.", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "cricket",
+      "title": "Inter-department cricket",
+      "category": "sports",
+      "date": "2026-10-06",
+      "dateLabel": "October 6–8, 2026",
+      "summary": "53 runs off 25 balls in an eight-over match. Our team won the match and finished the tournament runners-up.",
+      "story": "The inter-department tournament took place at Geeta University in collaboration with NIAT. The award ceremony was on October 8.",
+      "evidence": [],
+      "media": [
+        { "src": "assets/images/cricket-01.jpg", "alt": "", "caption": "Receiving recognition at the inter-department cricket tournament.", "available": false },
+        { "src": "assets/images/cricket-02.jpg", "alt": "", "caption": "A memorable moment from the tournament where our team finished runners-up.", "available": false }
+      ],
+      "reflection": "",
+      "feature": { "caption": "ON THE PITCH", "display": "53 / 25", "description": "A match win and a runners-up finish at the inter-department tournament, held at Geeta University with NIAT." }
+    },
+    {
+      "id": "syter",
+      "title": "SYTER",
+      "category": "build",
+      "date": null,
+      "dateLabel": "",
+      "summary": "A digital number-system converter built using Lovable.",
+      "story": "SYTER makes number-system concepts easier to understand and use. Its learning and converter sections cover binary, decimal, octal and hexadecimal references. The interface includes installation and offline-ready messaging under the Powered by CP (NIAT) branding.",
+      "evidence": [
+        { "label": "Live project", "url": "https://syter-digital-forge.lovable.app" }
+      ],
+      "media": [
+        { "src": "assets/images/syter-01.jpg", "alt": "SYTER homepage displaying number-system conversion references and learning tools.", "caption": "SYTER — a digital number-system converter built using Lovable.", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "formcraft",
+      "title": "FormCraft",
+      "category": "build",
+      "date": null,
+      "dateLabel": "",
+      "summary": "A survey-building and response-management platform.",
+      "story": "FormCraft lets users create and share surveys and manage their responses. Its dashboard brings survey creation and response-management options together.",
+      "evidence": [
+        { "label": "Live project", "url": "https://formcraft-ashy-nine.vercel.app/" },
+        { "label": "GitHub repository", "url": "https://github.com/mkpalld2008-cp/Formcraft" }
+      ],
+      "media": [
+        { "src": "assets/images/formcraft-01.jpg", "alt": "FormCraft survey management dashboard displaying survey creation and response-management options.", "caption": "FormCraft — a survey workspace for creating, sharing and managing forms.", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "campus-shield",
+      "title": "Campus Shield",
+      "category": "competition",
+      "date": null,
+      "dateLabel": "",
+      "summary": "A team project at NexHack 2.0 · Team F1_17.",
+      "story": "I participated in NexHack 2.0 with Team F1_17. Campus Shield was our concept for campus document exchange informed by zero-trust principles.",
+      "evidence": [
+        { "label": "Team Repository", "url": "https://github.com/nihal-hnm/CAMPUS.SHIELD" }
+      ],
+      "media": [
+        { "src": "assets/images/campus-shield-01.jpg", "alt": "Campus Shield project presentation at NexHack 2.0", "caption": "Campus Shield — a team cybersecurity concept presented at NexHack 2.0.", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "eventyay",
+      "title": "Eventyay",
+      "category": "open-source",
+      "date": null,
+      "dateLabel": "",
+      "summary": "Venue-map improvements · PR closed without merging.",
+      "story": "For the open-source event-management project, I explored public venue-address usability, map interaction, address copying and directions. I tested and demonstrated the work locally. PR #8798 closed without merging, making it a contribution attempt and learning experience.",
+      "evidence": [
+        { "label": "PR #8798 · closed without merging", "url": "https://github.com/fossasia/eventyay/pull/8798" }
+      ],
+      "media": [
+        { "src": "assets/images/eventyay-01.jpg", "alt": "", "caption": "Exploring venue-map improvements through an open-source contribution to Eventyay.", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "quizmaster",
+      "title": "QuizMaster",
+      "category": "open-source",
+      "date": null,
+      "dateLabel": "",
+      "summary": "Three open-source pull requests covering science questions and quiz validation.",
+      "story": "PR #57 proposed additional science questions. PR #142 addressed quiz title, description and category validation. PR #264 covered science-question corrections and validation-related improvements.",
+      "evidence": [
+        { "label": "PR #57 · science questions", "url": "https://github.com/niat-web/QuizMaster/pull/57" },
+        { "label": "PR #142 · quiz validation", "url": "https://github.com/niat-web/QuizMaster/pull/142" },
+        { "label": "PR #264 · science corrections", "url": "https://github.com/niat-web/QuizMaster/pull/264" }
+      ],
+      "media": [
+        { "src": "assets/images/quizmaster-01.jpg", "alt": "", "caption": "", "available": false }
+      ],
+      "reflection": ""
+    },
+    {
+      "id": "sports-club",
+      "title": "Sports Club President",
+      "category": "sports",
+      "date": null,
+      "dateLabel": "",
+      "summary": "NIAT Sports Club President.",
+      "story": "A leadership role beyond academics and coding.",
+      "evidence": [],
+      "media": [],
+      "reflection": "",
+      "feature": { "caption": "LEADERSHIP", "display": "NIAT", "description": "Serving as Sports Club President at NIAT is part of my year beyond the classroom." }
+    }
+  ]
+}
