@@ -22,7 +22,7 @@
         { "label": "Team Repository", "url": "https://github.com/nihal-hnm/MonthEND" }
       ],
       "media": [
-        { "src": "assets/certificates/monthend-certificate.jpg", "alt": "Best Use of Gemma 4 award certificate", "caption": "Best Use of Gemma 4 — Hacktoberfest Hack Day Panipat × NIAT–GeetaU, October 30, 2026.", "available": false }
+        { "src": "assets/certificates/monthend-certificate.jpg", "alt": "Certificate of Achievement for Best Use of Gemma 4 with MonthEND at Hacktoberfest Hack Day Panipat × NIAT–GeetaU.", "caption": "Best Use of Gemma 4 — MonthEND, Hacktoberfest Hack Day Panipat × NIAT–GeetaU, October 30, 2026.", "available": true }
       ],
       "reflection": ""
     },
@@ -36,8 +36,8 @@
       "story": "The inter-department tournament took place at Geeta University in collaboration with NIAT. The award ceremony was on October 8.",
       "evidence": [],
       "media": [
-        { "src": "assets/images/cricket-01.jpg", "alt": "", "caption": "Receiving recognition at the inter-department cricket tournament.", "available": false },
-        { "src": "assets/images/cricket-02.jpg", "alt": "", "caption": "A memorable moment from the tournament where our team finished runners-up.", "available": false }
+        { "src": "assets/images/cricket-01.jpeg", "alt": "A cricket player in a blue jersey receiving a plaque from a presenter beside three others at the Geeta University tournament backdrop.", "caption": "Receiving recognition at the inter-department cricket tournament.", "available": true },
+        { "src": "assets/images/cricket-02.jpeg", "alt": "A Man of the Match cricket plaque and silver-colored medal bearing the Geeta University name.", "caption": "Man of the Match plaque and medal from the inter-department cricket tournament.", "available": true }
       ],
       "reflection": "",
       "feature": { "caption": "ON THE PITCH", "display": "53 / 25", "description": "A match win and a runners-up finish at the inter-department tournament, held at Geeta University with NIAT." }
